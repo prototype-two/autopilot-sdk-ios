@@ -21,7 +21,7 @@
 
 import PackageDescription
 
-let version = "2.21.0"
+let version = "2.22.0"
 // Must match gradle.properties `spm.dist.repository` (owner/repo of the public dist repo).
 let binaryReleaseRepo = "prototype-two/autopilot-sdk-ios"
 let baseUrl = "https://github.com/\(binaryReleaseRepo)/releases/download/v\(version)"
@@ -44,35 +44,35 @@ let package = Package(
         .binaryTarget(
             name: "MobileApi",
             url: "\(baseUrl)/MobileApi.xcframework.zip",
-            checksum: "018a00c8f2b3075d7052612b156322663fda1b6ebf42e32a44dec46b23aa5053"
+            checksum: "3cbda3040d91c9f441bdff0afc5b1cbadc2b31a2a5fa4e5e288dcf85cdf983eb"
         ),
 
         // ── Core (required — analytics engine) ─────────────────────────
         .binaryTarget(
             name: "MobileCore",
             url: "\(baseUrl)/MobileCore.xcframework.zip",
-            checksum: "0bab0ebbf2165f733c7470488ddbb6b055168a7b2ac9a96b1c5a76f404d749d3"
+            checksum: "404847343739be92c5be80d7f57e407f7dbe1ee298b96d6bf2dc5932a981d30b"
         ),
 
         // ── Firebase adapter ────────────────────────────────────────────
         .binaryTarget(
             name: "MobileAdapterFirebase",
             url: "\(baseUrl)/MobileAdapterFirebase.xcframework.zip",
-            checksum: "7692c38dfc641f1b04fee26961a390ba14ad8b1ceaf462273667a0a49112b5af"
+            checksum: "d4a839be01bbd75d8e2c4ea6abb16fcd1c4cfa50f840d2d500486af897f889e7"
         ),
 
         // ── Amplitude adapter ───────────────────────────────────────────
         .binaryTarget(
             name: "MobileAdapterAmplitude",
             url: "\(baseUrl)/MobileAdapterAmplitude.xcframework.zip",
-            checksum: "e34989eb218861677eaa60d0d845014ef6acc0ffdcf5c7ea4ec44a27b01e53bc"
+            checksum: "fee6392e7209c0cf7f39067dad94d7bb6458fa67a9cfdd0cbedeb0cda056d843"
         ),
 
         // ── AppsFlyer adapter ───────────────────────────────────────────
         .binaryTarget(
             name: "MobileAdapterAppsFlyer",
             url: "\(baseUrl)/MobileAdapterAppsFlyer.xcframework.zip",
-            checksum: "a0e0e2f6f92e4b4514f4e4b75bd82ce399bf5385a4577fb2181193c23b825b25"
+            checksum: "dce54335393e363fa9bf5dd32783ec20ca59d7d7ca74d1d7f2aa3aa1fa1bf336"
         ),
 
         // ── Braze adapter ───────────────────────────────────────────────
@@ -81,7 +81,7 @@ let package = Package(
         .binaryTarget(
             name: "MobileAdapterBraze",
             url: "\(baseUrl)/MobileAdapterBraze.xcframework.zip",
-            checksum: "b5c32ca88125980b1518e802d8f00d4487ce64d9c8582fed7df64dc2216827d0"
+            checksum: "23a7318d44ce81e338fadd400df2271f1357a8c6994623bd203ef991459bf5b8"
         ),
     ]
 )
